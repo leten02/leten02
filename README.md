@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2800&pause=900&color=14C7A4&center=true&vCenter=true&width=640&lines=AI+Agent+Builder;Idea+%E2%86%92+Product%2C+in+days;Autonomous+Agents+%C2%B7+MCP-deep+%C2%B7+Ships+Fast" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2800&pause=900&color=14C7A4&center=true&vCenter=true&width=640&lines=Forward+Deployed+Engineer;Co-founder+at+AiQ;From+field+problem+to+live+operation" alt="typing" />
 
 # 이태현 · Lee Tae Hyun
 
-**아이디어를 AI 에이전트로 제품화하는 빌더**
+**Forward Deployed Engineer · AiQ 공동창업자**
 
-AI가 스스로 문제를 찾고 만들게 설계하고, LLM을 실제 사용자 가치로 바꿉니다.<br/>
-MCP와 토큰 경제까지 파고들어, 도구를 만드는 시야로 빠르게 출시합니다.
+고객 현장의 문제를 정의하고, 실제로 쓰이는 AI 시스템을 만들어 운영까지 합니다.
 
-<a href="https://taehyun-lee.vercel.app">
+<a href="https://leten02.com">
   <img src="https://img.shields.io/badge/🔗_Portfolio-1F2127?style=for-the-badge&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="mailto:th200202@gmail.com">
@@ -34,17 +33,23 @@ MCP와 토큰 경제까지 파고들어, 도구를 만드는 시야로 빠르게
 
 ```ts
 const now = {
-  building:  "The AI [X] Pipeline — 자율 멀티 에이전트 고도화",
-  shipping:  "Notion School Sync — Gemini 감독 리포트 운영 중",
-  measuring: "GCS-PULSE — CLI vs MCP 토큰·스키마 오버헤드 실측",
+  building:  "AiQ — 실제 업무로 평가하는 AI 채용 플랫폼",
+  shipping:  "어울렁더울렁 — 옥천 청년 모임·함께 귀가 서비스",
+  open:      "UXUIGuard — 오프라인 MCP 서버와 UX/UI 에이전트",
   learning:  ["MCP 서버 설계", "agent eval", "토큰 최적화"],
-  mantra:    "idea → agent → product, in days 🚀",
+  mantra:    "field → product → operation",
 };
 ```
 
 🚧 빌딩 중 &nbsp;·&nbsp; 🟢 배포 운영 &nbsp;·&nbsp; 🔬 실측/실험 &nbsp;·&nbsp; 🌱 학습 중
 
 ## 📂 대표 작업
+
+- **[AiQ](https://aiq.io.kr)** (비공개 저장소): 가상 회사에서 실제 업무를 해 보게 하는 채용 평가. 공공기관 채용시험 운영, 시험 관제와 AI 장애 대응
+- **[어울렁더울렁](https://github.com/leten02/eoulleong)** ([서비스](https://eoulleong.kr)): 옥천신문사와 함께 만든 청년 모임·함께 귀가 서비스. 머지 PR 239건
+- **[UXUIGuard](https://github.com/leten02/uxuiguard)** ([npm](https://www.npmjs.com/package/uxuiguard)): Claude Code·Codex용 UX/UI 에이전트와 오프라인 MCP 서버
+
+### 그 밖의 작업
 
 <table>
 <tr>
@@ -97,7 +102,7 @@ Claude + NotebookLM 자율 멀티 에이전트 — 문제 발굴 → Red/Blue �
 </tr>
 </table>
 
-<sub>🔒 비공개 · **AI Work Test** — AI 협업 사고력 6축 채점 + 프롬프트 인젝션 방어 · **D-Return** — 폐업 기업 데이터 비식별화 AI 학습데이터 파이프라인</sub>
+<sub>🔒 비공개 · **D-Return** — 폐업 기업 데이터 비식별화 파이프라인</sub>
 
 ## 🛠️ Stack
 
@@ -129,5 +134,5 @@ Claude + NotebookLM 자율 멀티 에이전트 — 문제 발굴 → Red/Blue �
 
 <div align="center">
 <br/>
-<sub>AI 에이전트 · 빠른 프로토타입 · AI를 제품에 녹이는 일이라면 언제든 — <a href="mailto:th200202@gmail.com">th200202@gmail.com</a></sub>
+<sub>Forward Deployed Engineer · AI Engineer 제안을 기다립니다 — <a href="mailto:th200202@gmail.com">th200202@gmail.com</a></sub>
 </div>
